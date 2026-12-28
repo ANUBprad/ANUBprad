@@ -1,9 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="158" viewBox="0 0 1000 158">
-  <rect x="1" y="1" width="998" height="156" rx="10" fill="#171b22" stroke="#303946" stroke-width="2"/>
-  <path d="M28 28V130" stroke="#61b7c8" stroke-width="3"/>
-  <text x="52" y="48" fill="#61b7c8" font-family="Georgia, 'Times New Roman', serif" font-size="42">“</text>
-  <text x="88" y="55" fill="#e5eaf1" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic">I enjoy taking LLMs beyond the demo — building agentic workflows, RAG pipelines,</text>
-  <text x="88" y="84" fill="#e5eaf1" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic">and tool-calling systems, then applying evaluation, observability, and solid</text>
-  <text x="88" y="113" fill="#e5eaf1" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic">engineering to make them reliable in production.</text>
-  <text x="948" y="137" text-anchor="end" fill="#9ba8b8" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="2">— ANONYMOUS</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="112" viewBox="0 0 1000 112">
+  <rect x="1" y="1" width="998" height="110" rx="10" fill="#171b22" stroke="#303946" stroke-width="2"/>
+  <path d="M28 22V90" stroke="#61b7c8" stroke-width="3"/>
+  <text x="52" y="51" fill="#61b7c8" font-family="Georgia, 'Times New Roman', serif" font-size="38">“</text>
+  <text x="88" y="51" fill="#e5eaf1" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic">I build agentic LLM systems with RAG and tool calling — then evaluate, trace, and optimize them for production.</text>
+  <text x="948" y="84" text-anchor="end" fill="#9ba8b8" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2">— ANONYMOUS</text>
 </svg>
