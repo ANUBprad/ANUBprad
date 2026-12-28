@@ -57,8 +57,14 @@ Applied AI Engineer Intern
 
 ---
 
-<div align="center">
+<table>
+<tr>
+<td align="center">
 
-*“The real challenge isn't getting AI to make a promise. It's building systems that can keep it — through better reasoning, honest evaluation, and relentless iteration.”*
+*“AI can promise the extraordinary; engineering is what makes it dependable. The real work is turning possibility into something people can trust.”*
 
-</div>
+**— Anonymous**
+
+</td>
+</tr>
+</table>
