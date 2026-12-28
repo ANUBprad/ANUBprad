@@ -22,92 +22,21 @@ I care about more than getting a demo to work. I enjoy tracing failure modes, im
 
 ---
 
-<img src="./assets/section-open-source.svg?v=9a26452" alt="02 / Open Source Contributions" width="100%">
+<img src="./assets/section-open-source.svg?v=professional1" alt="02 / Open Source Contributions" width="100%">
 
-I enjoy getting involved in projects beyond my own repositories — debugging edge cases, improving reliability, tightening security, and contributing fixes upstream.
+Contributing fixes and improvements to established open-source projects, with a focus on **AI infrastructure, developer tooling, reliability, and security**.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Project | Contribution | Pull request |
+|:--|:--|:--:|
+| [ML4SCI · DeepLense-AI-Scientist](https://github.com/ML4SCI/DeepLense-AI-Scientist) | Atomic run-manifest writes | [#1041](https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/1041) · Merged |
+| [NVIDIA · auto-ontology](https://github.com/NVIDIA/auto-ontology) | Prevented stale chat results from persisting after conversation recreation | [#1316](https://github.com/NVIDIA/auto-ontology/pull/1316) |
+| [Ollama](https://github.com/ollama/ollama) | Streaming tool-call parser fixes for DeepSeek3 and OLMo3 | [#18682](https://github.com/ollama/ollama/pull/18682) · [#18677](https://github.com/ollama/ollama/pull/18677) |
+| [Cognee](https://github.com/topoteretes/cognee) | Restricted tool-handler resolution and protected graph model titles | [#5583](https://github.com/topoteretes/cognee/pull/5583) |
+| [Copperhead](https://github.com/copperheadhq/copperhead) | Bounded regex evaluation to mitigate ReDoS | [#368](https://github.com/copperheadhq/copperhead/pull/368) |
+| [Visual Studio Code](https://github.com/microsoft/vscode) | Fixed a terminal-disposal lifecycle hang | [#339463](https://github.com/microsoft/vscode/pull/339463) |
+| [LangChain · OpenWiki](https://github.com/langchain-ai/openwiki) | Improved root-relative Markdown link handling | [#608](https://github.com/langchain-ai/openwiki/pull/608) |
 
-**[ML4SCI / DeepLense-AI-Scientist](https://github.com/ML4SCI/DeepLense-AI-Scientist)**
-
-Atomic run-manifest writes to prevent data loss on failed writes.
-
-<sub><a href="https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/1041">PR #1041</a> · <strong>MERGED</strong></sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[NVIDIA / auto-ontology](https://github.com/NVIDIA/auto-ontology)**
-
-Prevented stale in-flight chat responses from persisting after conversation recreation.
-
-<sub><a href="https://github.com/NVIDIA/auto-ontology/pull/1316">PR #1316</a> · OPEN</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Ollama / ollama](https://github.com/ollama/ollama)**
-
-Fixed streaming tool-call parsing edge cases across DeepSeek3 and OLMo3.
-
-<sub><a href="https://github.com/ollama/ollama/pull/18682">PR #18682</a> · <a href="https://github.com/ollama/ollama/pull/18677">PR #18677</a> · OPEN</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[Cognee](https://github.com/topoteretes/cognee)**
-
-Hardened tool-handler resolution with namespace restrictions and protected built-in graph model titles.
-
-<sub><a href="https://github.com/topoteretes/cognee/pull/5583">PR #5583</a> · OPEN</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Copperhead](https://github.com/copperheadhq/copperhead)**
-
-Bounded regex evaluation to mitigate ReDoS and prevent expensive searches from blocking execution.
-
-<sub><a href="https://github.com/copperheadhq/copperhead/pull/368">PR #368</a> · OPEN</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[Visual Studio Code](https://github.com/microsoft/vscode)**
-
-Fixed a terminal disposal lifecycle edge case that could leave a Promise pending indefinitely.
-
-<sub><a href="https://github.com/microsoft/vscode/pull/339463">PR #339463</a> · OPEN</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[LangChain / OpenWiki](https://github.com/langchain-ai/openwiki)**
-
-Improved root-relative Markdown link handling and graph validation in generated wiki pages.
-
-<sub><a href="https://github.com/langchain-ai/openwiki/pull/608">PR #608</a> · OPEN</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**More upstream work**
-
-Additional fixes and documentation proposals across Metaflow, LangChain, Streamlit, RAE, and OpenVerifiableLLM are not listed here because the corresponding PRs were closed without a confirmed merge.
-
-</td>
-</tr>
-</table>
-
-<sub>Also active in issue reporting and technical discussions: <a href="https://github.com/Netflix/metaflow/issues/3575">Metaflow</a> · <a href="https://github.com/google-gemini/gemini-cli/issues/30099">Gemini CLI</a> · <a href="https://github.com/0dust/giraffe/issues/160">Giraffe</a> · <a href="https://github.com/PostHog/posthog/issues/43792">PostHog</a> · <a href="https://github.com/langchain-ai/langchain/issues/41141">LangChain</a>.</sub>
+<sub>Additional issue investigations and discussions: <a href="https://github.com/Netflix/metaflow/issues/3575">Metaflow</a> · <a href="https://github.com/google-gemini/gemini-cli/issues/30099">Gemini CLI</a> · <a href="https://github.com/0dust/giraffe/issues/160">Giraffe</a> · <a href="https://github.com/PostHog/posthog/issues/43792">PostHog</a> · <a href="https://github.com/langchain-ai/langchain/issues/41141">LangChain</a>.</sub>
 
 ---
 
