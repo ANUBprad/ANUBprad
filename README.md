@@ -6,8 +6,6 @@
 
 *Building things that think, work, and don't quietly break.*
 
-[Portfolio](https://anubhab99.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/anubhabpradhan) &nbsp;·&nbsp; [GitHub](https://github.com/ANUBprad) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/Anubhab25)
-
 <img src="./assets/holiday-treats-optimized.gif" alt="Holiday treats animation" width="480">
 
 </div>
