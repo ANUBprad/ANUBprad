@@ -2,7 +2,7 @@
 
 <img src="./assets/name-heading-color.svg?v=1" alt="ANUBHAB PRADHAN" width="100%">
 
-### <span style="color="#67e8f9">AI Engineer</span> · <span style="color="#c4b5fd">Traveler</span> · <span style="color="#fda4af">Hustler</span>
+### AI Engineer · Traveler · Hustler
 
 *Building things that think, work, and don't quietly break.*
 
