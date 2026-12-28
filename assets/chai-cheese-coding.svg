@@ -12,29 +12,29 @@
     .tag{font-family:'Segoe Script','Brush Script MT','Lucida Handwriting',cursive;font-size:20px;font-style:italic;fill:url(#gold)}
   </style>
   <!-- Original six-row ASCII block lettering; each word is kept intact. -->
-  <text class="word" x="105" y="40" fill="url(#red)" filter="url(#depth)" xml:space="preserve">
+  <text class="word" x="30" y="40" fill="url(#red)" filter="url(#depth)" xml:space="preserve">
     <tspan x="105" y="40"> ██████╗██╗  ██╗ █████╗ ██╗</tspan>
-    <tspan x="105" dy="14">██╔════╝██║  ██║██╔══██╗██║</tspan>
-    <tspan x="105" dy="14">██║     ███████║███████║██║</tspan>
-    <tspan x="105" dy="14">██║     ██╔══██║██╔══██║██║</tspan>
-    <tspan x="105" dy="14">╚██████╗██║  ██║██║  ██║██║</tspan>
-    <tspan x="105" dy="14"> ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝</tspan>
+    <tspan x="30" dy="14">██╔════╝██║  ██║██╔══██╗██║</tspan>
+    <tspan x="30" dy="14">██║     ███████║███████║██║</tspan>
+    <tspan x="30" dy="14">██║     ██╔══██║██╔══██║██║</tspan>
+    <tspan x="30" dy="14">╚██████╗██║  ██║██║  ██║██║</tspan>
+    <tspan x="30" dy="14"> ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝</tspan>
   </text>
-  <text class="word" x="365" y="40" fill="url(#green)" filter="url(#depth)" xml:space="preserve">
+  <text class="word" x="280" y="40" fill="url(#green)" filter="url(#depth)" xml:space="preserve">
     <tspan x="365" y="40"> ██████╗██╗  ██╗███████╗███████╗███████╗</tspan>
-    <tspan x="365" dy="14">██╔════╝██║  ██║██╔════╝██╔════╝██╔════╝</tspan>
-    <tspan x="365" dy="14">██║     ███████║█████╗  ███████╗███████╗</tspan>
-    <tspan x="365" dy="14">██║     ██╔══██║██╔══╝  ╚════██║╚════██║</tspan>
-    <tspan x="365" dy="14">╚██████╗██║  ██║███████╗███████║███████║</tspan>
-    <tspan x="365" dy="14"> ╚═════╝╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝</tspan>
+    <tspan x="280" dy="14">██╔════╝██║  ██║██╔════╝██╔════╝██╔════╝</tspan>
+    <tspan x="280" dy="14">██║     ███████║█████╗  ███████╗███████╗</tspan>
+    <tspan x="280" dy="14">██║     ██╔══██║██╔══╝  ╚════██║╚════██║</tspan>
+    <tspan x="280" dy="14">╚██████╗██║  ██║███████╗███████║███████║</tspan>
+    <tspan x="280" dy="14"> ╚═════╝╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝</tspan>
   </text>
-  <text class="word" x="640" y="40" fill="url(#blue)" filter="url(#depth)" xml:space="preserve">
+  <text class="word" x="650" y="40" fill="url(#blue)" filter="url(#depth)" xml:space="preserve">
     <tspan x="640" y="40"> ██████╗ ██████╗ ██████╗ ██╗███╗   ██╗ ██████╗</tspan>
-    <tspan x="640" dy="14">██╔════╝██╔═══██╗██╔══██╗██║████╗  ██║██╔════╝</tspan>
-    <tspan x="640" dy="14">██║     ██║   ██║██║  ██║██║██╔██╗ ██║██║  ███╗</tspan>
-    <tspan x="640" dy="14">██║     ██║   ██║██║  ██║██║██║╚██╗██║██║   ██║</tspan>
-    <tspan x="640" dy="14">╚██████╗╚██████╔╝██████╔╝██║██║ ╚████║╚██████╔╝</tspan>
-    <tspan x="640" dy="14"> ╚═════╝ ╚═════╝ ╚═════╝ ╚═╝╚═╝  ╚═══╝ ╚═════╝</tspan>
+    <tspan x="650" dy="14">██╔════╝██╔═══██╗██╔══██╗██║████╗  ██║██╔════╝</tspan>
+    <tspan x="650" dy="14">██║     ██║   ██║██║  ██║██║██╔██╗ ██║██║  ███╗</tspan>
+    <tspan x="650" dy="14">██║     ██║   ██║██║  ██║██║██║╚██╗██║██║   ██║</tspan>
+    <tspan x="650" dy="14">╚██████╗╚██████╔╝██████╔╝██║██║ ╚████║╚██████╔╝</tspan>
+    <tspan x="650" dy="14"> ╚═════╝ ╚═════╝ ╚═════╝ ╚═╝╚═╝  ╚═══╝ ╚═════╝</tspan>
   </text>
   <text class="tag" x="1040" y="190" text-anchor="end" filter="url(#gold-glow)">Always Grinding</text>
   <path d="M 875 204 Q 955 211 1040 204" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"/>
