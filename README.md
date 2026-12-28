@@ -52,11 +52,11 @@ Applied AI Engineer Intern
 <img src="./assets/section-toolkit.svg" alt="03 / Toolkit" width="100%">
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,go,ts,js,postgres,redis,sqlite,fastapi,graphql,pytorch,docker,kubernetes,aws,gcp,linux,git,github,githubactions&perline=7" alt="Python, Java, Go, TypeScript, JavaScript, PostgreSQL, Redis, SQLite, FastAPI, GraphQL, PyTorch, Docker, Kubernetes, AWS, Google Cloud, Linux, Git, GitHub and GitHub Actions">
+  <img src="https://skillicons.dev/icons?i=python,java,go,ts,js,postgres,redis,sqlite,fastapi,graphql,pytorch,docker,kubernetes,aws,gcp,linux,git,github,githubactions,langchain,helm&perline=7" alt="Python, Java, Go, TypeScript, JavaScript, PostgreSQL, Redis, SQLite, FastAPI, GraphQL, PyTorch, Docker, Kubernetes, AWS, Google Cloud, Linux, Git, GitHub, GitHub Actions, LangChain and Helm">
 </p>
 
 ---
 
 <div align="center">
-<img src="./assets/closing-quote.svg" alt="AI can promise the extraordinary; engineering is what makes it dependable. The real work is turning possibility into something people can trust. — Anonymous" width="100%">
+<img src="./assets/closing-quote.svg" alt="I enjoy taking LLMs beyond the demo — building agentic workflows, RAG pipelines, and tool-calling systems, then applying evaluation, observability, and solid engineering to make them reliable in production. — Anonymous" width="100%">
 </div>
