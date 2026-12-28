@@ -58,5 +58,5 @@ Applied AI Engineer Intern
 ---
 
 <div align="center">
-<img src="./assets/closing-quote.svg?v=90d2910" alt="I build agentic LLM systems with RAG and tool calling — then evaluate, trace, and optimize them for production. — Anonymous" width="100%">
+<img src="./assets/closing-quote.svg?v=147846a" alt="I build agentic LLM systems with RAG and tool calling — then evaluate, trace, and optimize them for production." width="100%">
 </div>
