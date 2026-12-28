@@ -29,7 +29,3 @@ I'm a B.E. student in Artificial Intelligence and Data Science at CMR Institute 
 </p>
 
 **Also:** REST APIs, GraphQL, Temporal, LangChain, LangGraph, PyTorch, OpenAI/Anthropic/Groq APIs, pytest, JUnit, CI/CD, testing and debugging.
-
-<p align="center">
-  <img src="./assets/chai-cheese-coding.svg?v=2adbdadf19bf516ff652f13b8c86533f082460a6" alt="Chai, Chess, Coding — Always Grinding" width="100%">
-</p>
