@@ -12,7 +12,7 @@
 
 ---
 
-## 👋 A little about me
+<img src="./assets/section-about.svg" alt="01 / About" width="100%">
 
 I'm an **AI Engineer** focused on building practical, reliable AI systems. My work spans agentic workflows, LLM-powered applications, evaluation, and the backend services that support them.
 
@@ -22,7 +22,7 @@ I care about more than getting a demo to work. I enjoy tracing failure modes, im
 
 ---
 
-## 💼 Experience
+<img src="./assets/section-experience.svg" alt="02 / Experience" width="100%">
 
 <table>
 <tr>
@@ -49,7 +49,7 @@ Applied AI Engineer Intern
 
 ---
 
-## 🧰 Tools I work with
+<img src="./assets/section-toolkit.svg" alt="03 / Toolkit" width="100%">
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,go,ts,js,postgres,redis,sqlite,fastapi,graphql,pytorch,docker,kubernetes,aws,gcp,linux,git,github,githubactions&perline=7" alt="Python, Java, Go, TypeScript, JavaScript, PostgreSQL, Redis, SQLite, FastAPI, GraphQL, PyTorch, Docker, Kubernetes, AWS, Google Cloud, Linux, Git, GitHub and GitHub Actions">
@@ -57,14 +57,6 @@ Applied AI Engineer Intern
 
 ---
 
-<table>
-<tr>
-<td align="center">
-
-*“AI can promise the extraordinary; engineering is what makes it dependable. The real work is turning possibility into something people can trust.”*
-
-**— Anonymous**
-
-</td>
-</tr>
-</table>
+<div align="center">
+<img src="./assets/closing-quote.svg" alt="AI can promise the extraordinary; engineering is what makes it dependable. The real work is turning possibility into something people can trust. — Anonymous" width="100%">
+</div>
