@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/name-heading.svg?v=45a0cc2" alt="ANUBHAB PRADHAN" width="100%">
+<img src="./assets/name-heading.svg?v=c52aeee" alt="ANUBHAB PRADHAN" width="100%">
 
 **AI & Data Science Student · Applied AI · Backend Systems**
 
