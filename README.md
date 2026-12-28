@@ -21,38 +21,20 @@
 
 <img src="./assets/section-about-color.svg?v=1" alt="01 / About" width="100%">
 
-I'm an **AI Engineer** interested in building AI systems that do more than look impressive in a demo. I work across **agentic workflows, LLM-powered applications, and the backend systems** that make them useful in practice.
+<p align="center">
+  <em><strong>I'm fascinated by what happens when intelligent systems meet good software engineering.</strong></em>
+</p>
 
-What I enjoy most is the engineering behind the intelligence: understanding failure modes, improving tool use and reasoning, evaluating outputs, and making systems more dependable.
+I build with AI, but I'm just as interested in everything that makes it work: the logic behind an agent, the tools it chooses, the APIs it depends on, and the edge cases that show up outside a perfect demo.
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <strong> <span>01 · BUILD</span></strong><br>
-      Agentic workflows<br>
-      LLM applications<br>
-      Backend APIs
-    </td>
-    <td width="33%" valign="top">
-      <strong>02 · REFINE</strong><br>
-      Evaluation & tracing<br>
-      Tool-use reliability<br>
-      Failure analysis
-    </td>
-    <td width="34%" valign="top">
-      <strong>03 · EXPLORE</strong><br>
-      Open source<br>
-      AI infrastructure<br>
-      Developer tooling
-    </td>
-  </tr>
-</table>
+Most of my time goes into **experimenting with LLMs and agentic systems**, making them more reliable, and contributing improvements to the tools developers use.
 
-<p>
-  <img src="https://img.shields.io/badge/CURRENTLY_INTO-Agentic_AI-0891b2?style=flat-square" alt="Currently into Agentic AI">
-  <img src="https://img.shields.io/badge/LLM_EVALUATION-7c3aed?style=flat-square" alt="LLM evaluation">
-  <img src="https://img.shields.io/badge/RELIABILITY-059669?style=flat-square" alt="Reliability">
-  <img src="https://img.shields.io/badge/OPEN_SOURCE-db2777?style=flat-square" alt="Open source">
+<p align="center">
+  <span style="color:#67e8f9"><strong>BUILD THINGS</strong></span>
+  &nbsp;·&nbsp;
+  <span style="color:#a78bfa"><strong>BREAK THINGS</strong></span>
+  &nbsp;·&nbsp;
+  <span style="color:#fb7185"><strong>MAKE THEM BETTER</strong></span>
 </p>
 
 <p align="center"><img src="./assets/color-divider.svg?v=1" width="100%" alt=""></p>
