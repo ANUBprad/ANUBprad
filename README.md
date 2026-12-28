@@ -8,24 +8,8 @@
 
 </div>
 
-## About
-
-I'm a B.E. student in Artificial Intelligence and Data Science at CMR Institute of Technology, interested in building practical AI systems and reliable backend software. I enjoy working across the stack—from agent behaviour and evaluation to APIs, databases, and distributed workflows.
-
-**What I do:** Build and evaluate AI agents, develop backend services and APIs, and contribute fixes to open-source projects.
-
-## Experience
-
-**Hasprana Health Care Solutions**  
-*AI Engineer Intern · Jul 2026 – Nov 2026*
-
-**Lamatic.ai**  
-*Applied AI Engineer Intern · Jan 2026 – May 2026*
-
 ## Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,go,ts,js,postgres,redis,sqlite,fastapi,docker,kubernetes,aws,gcp,linux,git,github&perline=8" alt="Technical skills">
+  <img src="https://skillicons.dev/icons?i=python,java,go,ts,js,postgres,redis,sqlite,fastapi,graphql,pytorch,docker,kubernetes,aws,gcp,linux,git,github,githubactions&perline=7" alt="Skills: Python, Java, Go, TypeScript, JavaScript, PostgreSQL, Redis, SQLite, FastAPI, GraphQL, PyTorch, Docker, Kubernetes, AWS, Google Cloud, Linux, Git, GitHub and GitHub Actions">
 </p>
-
-**Also:** REST APIs, GraphQL, Temporal, LangChain, LangGraph, PyTorch, OpenAI/Anthropic/Groq APIs, pytest, JUnit, CI/CD, testing and debugging.
