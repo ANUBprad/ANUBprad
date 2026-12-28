@@ -2,7 +2,7 @@
 
 <img src="./assets/name-heading.svg?v=c52aeee" alt="ANUBHAB PRADHAN" width="100%">
 
-### AI Engineer · Applied AI · Backend Systems
+### AI Engineer · Traveler · Hustler
 
 *Building things that think, work, and don't quietly break.*
 
@@ -61,8 +61,6 @@ Applied AI Engineer Intern
 
 <div align="center">
 
-**Chai, chess & coding...** ☕ ♟️
-
-<sub>Always curious. Usually debugging something.</sub>
+*“The real challenge isn't getting AI to make a promise. It's building systems that can keep it — through better reasoning, honest evaluation, and relentless iteration.”*
 
 </div>
