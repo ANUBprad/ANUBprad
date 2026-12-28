@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210"><rect x="1" y="1" width="998" height="208" rx="12" fill="#f7f8fa" stroke="#d9dee7" stroke-width="2"/><path d="M34 34V176" stroke="#8797b0" stroke-width="4"/><text x="64" y="61" fill="#8797b0" font-family="Georgia, 'Times New Roman', serif" font-size="58">“</text><text x="105" y="82" fill="#202938" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic">AI can promise the extraordinary; engineering is what makes it dependable.</text><text x="105" y="121" fill="#202938" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic">The real work is turning possibility into something people can trust.</text><text x="105" y="169" fill="#667085" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3">— ANONYMOUS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="158" viewBox="0 0 1000 158">
+  <rect x="1" y="1" width="998" height="156" rx="10" fill="#171b22" stroke="#303946" stroke-width="2"/>
+  <path d="M28 28V130" stroke="#61b7c8" stroke-width="3"/>
+  <text x="52" y="48" fill="#61b7c8" font-family="Georgia, 'Times New Roman', serif" font-size="42">“</text>
+  <text x="88" y="55" fill="#e5eaf1" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic">I enjoy taking LLMs beyond the demo — building agentic workflows, RAG pipelines,</text>
+  <text x="88" y="84" fill="#e5eaf1" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic">and tool-calling systems, then applying evaluation, observability, and solid</text>
+  <text x="88" y="113" fill="#e5eaf1" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic">engineering to make them reliable in production.</text>
+  <text x="948" y="137" text-anchor="end" fill="#9ba8b8" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="2">— ANONYMOUS</text>
+</svg>
