@@ -58,5 +58,5 @@ Applied AI Engineer Intern
 ---
 
 <div align="center">
-<img src="./assets/closing-quote.svg" alt="I enjoy taking LLMs beyond the demo — building agentic workflows, RAG pipelines, and tool-calling systems, then applying evaluation, observability, and solid engineering to make them reliable in production. — Anonymous" width="100%">
+<img src="./assets/closing-quote.svg?v=90d2910" alt="I build agentic LLM systems with RAG and tool calling — then evaluate, trace, and optimize them for production. — Anonymous" width="100%">
 </div>
