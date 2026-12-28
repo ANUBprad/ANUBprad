@@ -21,11 +21,39 @@
 
 <img src="./assets/section-about-color.svg?v=1" alt="01 / About" width="100%">
 
-I'm an **AI Engineer** focused on building practical, reliable AI systems. My work spans agentic workflows, LLM-powered applications, evaluation, and the backend services that support them.
+I'm an **AI Engineer** interested in building AI systems that do more than look impressive in a demo. I work across **agentic workflows, LLM-powered applications, and the backend systems** that make them useful in practice.
 
-I care about more than getting a demo to work. I enjoy tracing failure modes, improving how agents reason and use tools, and building APIs and infrastructure that make AI-powered systems dependable.
+What I enjoy most is the engineering behind the intelligence: understanding failure modes, improving tool use and reasoning, evaluating outputs, and making systems more dependable.
 
-> **Currently into:** Agentic AI · LLM evaluation & reliability · Backend systems · Open-source engineering
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong> <span>01 · BUILD</span></strong><br>
+      Agentic workflows<br>
+      LLM applications<br>
+      Backend APIs
+    </td>
+    <td width="33%" valign="top">
+      <strong>02 · REFINE</strong><br>
+      Evaluation & tracing<br>
+      Tool-use reliability<br>
+      Failure analysis
+    </td>
+    <td width="34%" valign="top">
+      <strong>03 · EXPLORE</strong><br>
+      Open source<br>
+      AI infrastructure<br>
+      Developer tooling
+    </td>
+  </tr>
+</table>
+
+<p>
+  <img src="https://img.shields.io/badge/CURRENTLY_INTO-Agentic_AI-0891b2?style=flat-square" alt="Currently into Agentic AI">
+  <img src="https://img.shields.io/badge/LLM_EVALUATION-7c3aed?style=flat-square" alt="LLM evaluation">
+  <img src="https://img.shields.io/badge/RELIABILITY-059669?style=flat-square" alt="Reliability">
+  <img src="https://img.shields.io/badge/OPEN_SOURCE-db2777?style=flat-square" alt="Open source">
+</p>
 
 <p align="center"><img src="./assets/color-divider.svg?v=1" width="100%" alt=""></p>
 
