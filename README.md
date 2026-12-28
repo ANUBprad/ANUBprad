@@ -6,6 +6,10 @@
 
 [Portfolio](https://anubhab99.vercel.app/) · [LinkedIn](https://linkedin.com/in/anubhabpradhan) · [GitHub](https://github.com/ANUBprad) · [LeetCode](https://leetcode.com/u/Anubhab25)
 
+<p align="center">
+  <img src="./assets/holiday-treats-optimized.gif" alt="Holiday treats animation" width="480">
+</p>
+
 </div>
 
 ## About
