@@ -30,18 +30,24 @@ I care about more than getting a demo to work. I enjoy tracing failure modes, im
 
 **Hasprana Health Care Solutions**
 
-AI Engineer Intern
-
+*AI Engineer Intern*  
 <sub>Jul 2026 – Nov 2026</sub>
+
+- Audited a **62K-line Python** detection codebase; fixed calibration issues and added **251 automated tests**.
+- Improved U-Net segmentation mean IoU from **0.888 to 0.970** on clinical eye data.
+- Applied ONNX INT8 quantization, reducing model size by **75%**.
 
 </td>
 <td width="50%" valign="top">
 
 **Lamatic.ai**
 
-Applied AI Engineer Intern
-
+*Applied AI Engineer Intern*  
 <sub>Jan 2026 – May 2026</sub>
+
+- Investigated agent failures including wrong tool selection, fabricated plans, and reasoning loops.
+- Built execution tracing and multi-step **REST/GraphQL** workflows to improve debugging and reliability.
+- A/B-tested prompt and routing changes against task-completion and retention metrics; supported AWS deployment and live validation.
 
 </td>
 </tr>
