@@ -2,7 +2,7 @@
 
 <img src="./assets/name-heading.svg?v=c52aeee" alt="ANUBHAB PRADHAN" width="100%">
 
-### AI & Data Science Student · Applied AI · Backend Systems
+### AI Engineer · Applied AI · Backend Systems
 
 *Building things that think, work, and don't quietly break.*
 
@@ -16,11 +16,11 @@
 
 ## 👋 A little about me
 
-I'm a B.E. student in **Artificial Intelligence and Data Science at CMR Institute of Technology**. I enjoy building practical AI systems and reliable backend software — from figuring out why an agent made the wrong decision to making the APIs and infrastructure around it hold up.
+I'm an **AI Engineer** focused on building practical, reliable AI systems. My work spans agentic workflows, LLM-powered applications, evaluation, and the backend services that support them.
 
-My interests sit at the intersection of **applied AI, backend engineering, and open source**. I like understanding how things fail just as much as I like making them work.
+I care about more than getting a demo to work. I enjoy tracing failure modes, improving how agents reason and use tools, and building APIs and infrastructure that make AI-powered systems dependable.
 
-> **Currently into:** AI agents · Evaluation & reliability · Backend systems · Open-source fixes
+> **Currently into:** Agentic AI · LLM evaluation & reliability · Backend systems · Open-source engineering
 
 ---
 
