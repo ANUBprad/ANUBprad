@@ -1,18 +1,25 @@
 <div align="center">
 
-<img src="./assets/name-heading.svg?v=c52aeee" alt="ANUBHAB PRADHAN" width="100%">
+<img src="./assets/name-heading-color.svg?v=1" alt="ANUBHAB PRADHAN" width="100%">
 
-### AI Engineer · Traveler · Hustler
+### <span style="color="#67e8f9">AI Engineer</span> · <span style="color="#c4b5fd">Traveler</span> · <span style="color="#fda4af">Hustler</span>
 
 *Building things that think, work, and don't quietly break.*
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AGENTIC_AI-0891b2?style=for-the-badge&logoColor=white" alt="Agentic AI">
+  <img src="https://img.shields.io/badge/LLM_SYSTEMS-7c3aed?style=for-the-badge&logoColor=white" alt="LLM Systems">
+  <img src="https://img.shields.io/badge/OPEN_SOURCE-db2777?style=for-the-badge&logoColor=white" alt="Open Source">
+  <img src="https://img.shields.io/badge/CLOUD-059669?style=for-the-badge&logoColor=white" alt="Cloud">
+</p>
 
 <img src="./assets/holiday-treats-optimized.gif" alt="Holiday treats animation" width="480">
 
 </div>
 
----
+<p align="center"><img src="./assets/color-divider.svg?v=1" width="100%" alt=""></p>
 
-<img src="./assets/section-about.svg" alt="01 / About" width="100%">
+<img src="./assets/section-about-color.svg?v=1" alt="01 / About" width="100%">
 
 I'm an **AI Engineer** focused on building practical, reliable AI systems. My work spans agentic workflows, LLM-powered applications, evaluation, and the backend services that support them.
 
@@ -20,9 +27,9 @@ I care about more than getting a demo to work. I enjoy tracing failure modes, im
 
 > **Currently into:** Agentic AI · LLM evaluation & reliability · Backend systems · Open-source engineering
 
----
+<p align="center"><img src="./assets/color-divider.svg?v=1" width="100%" alt=""></p>
 
-<img src="./assets/section-open-source.svg?v=professional1" alt="02 / Open Source Contributions" width="100%">
+<img src="./assets/section-open-source-color.svg?v=1" alt="02 / Open Source Contributions" width="100%">
 
 Contributing fixes and improvements to established open-source projects, with a focus on **AI infrastructure, developer tooling, reliability, and security**.
 
@@ -38,16 +45,16 @@ Contributing fixes and improvements to established open-source projects, with a 
 
 <sub>Additional issue investigations and discussions: <a href="https://github.com/Netflix/metaflow/issues/3575">Metaflow</a> · <a href="https://github.com/google-gemini/gemini-cli/issues/30099">Gemini CLI</a> · <a href="https://github.com/0dust/giraffe/issues/160">Giraffe</a> · <a href="https://github.com/PostHog/posthog/issues/43792">PostHog</a> · <a href="https://github.com/langchain-ai/langchain/issues/41141">LangChain</a>.</sub>
 
----
+<p align="center"><img src="./assets/color-divider.svg?v=1" width="100%" alt=""></p>
 
-<img src="./assets/section-toolkit.svg" alt="03 / Toolkit" width="100%">
+<img src="./assets/section-toolkit-color.svg?v=1" alt="03 / Toolkit" width="100%">
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,go,ts,js,postgres,redis,sqlite,fastapi,graphql,pytorch,docker,kubernetes,aws,gcp,linux,git,github,githubactions,bash,vscode&perline=7" alt="Python, Java, Go, TypeScript, JavaScript, PostgreSQL, Redis, SQLite, FastAPI, GraphQL, PyTorch, Docker, Kubernetes, AWS, Google Cloud, Linux, Git, GitHub, GitHub Actions, Bash and Visual Studio Code">
 </p>
 
----
+<p align="center"><img src="./assets/color-divider.svg?v=1" width="100%" alt=""></p>
 
 <div align="center">
-<img src="./assets/closing-quote-v2.svg" alt="LLMs, agents, RAG, evals, and a little chaos — that's the part of tech I can't get enough of." width="100%">
+<img src="./assets/closing-quote-color.svg?v=1" alt="LLMs, agents, RAG, evals, and a little chaos — that's the part of tech I can't get enough of." width="100%">
 </div>
