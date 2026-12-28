@@ -8,6 +8,20 @@
 
 </div>
 
+## About
+
+I'm a B.E. student in Artificial Intelligence and Data Science at CMR Institute of Technology, interested in building practical AI systems and reliable backend software. I enjoy working across the stack—from agent behaviour and evaluation to APIs, databases, and distributed workflows.
+
+**What I do:** Build and evaluate AI agents, develop backend services and APIs, and contribute fixes to open-source projects.
+
+## Experience
+
+**Hasprana Health Care Solutions**  
+*AI Engineer Intern · Jul 2026 – Nov 2026*
+
+**Lamatic.ai**  
+*Applied AI Engineer Intern · Jan 2026 – May 2026*
+
 ## Skills
 
 <p align="center">
