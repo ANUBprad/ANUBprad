@@ -58,11 +58,11 @@ I care about more than getting a demo to work. I enjoy tracing failure modes, im
 <img src="./assets/section-toolkit.svg" alt="03 / Toolkit" width="100%">
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,go,ts,js,postgres,redis,sqlite,fastapi,graphql,pytorch,docker,kubernetes,aws,gcp,linux,git,github,githubactions,langchain,helm&perline=7" alt="Python, Java, Go, TypeScript, JavaScript, PostgreSQL, Redis, SQLite, FastAPI, GraphQL, PyTorch, Docker, Kubernetes, AWS, Google Cloud, Linux, Git, GitHub, GitHub Actions, LangChain and Helm">
+  <img src="https://skillicons.dev/icons?i=python,java,go,ts,js,postgres,redis,sqlite,fastapi,graphql,pytorch,docker,kubernetes,aws,gcp,linux,git,github,githubactions,bash,vscode&perline=7" alt="Python, Java, Go, TypeScript, JavaScript, PostgreSQL, Redis, SQLite, FastAPI, GraphQL, PyTorch, Docker, Kubernetes, AWS, Google Cloud, Linux, Git, GitHub, GitHub Actions, Bash and Visual Studio Code">
 </p>
 
 ---
 
 <div align="center">
-<img src="./assets/closing-quote.svg?v=147846a" alt="I build agentic LLM systems with RAG and tool calling — then evaluate, trace, and optimize them for production." width="100%">
+<img src="./assets/closing-quote-centered.svg" alt="I build agentic LLM systems with RAG and tool calling — then evaluate, trace, and optimize them for production." width="100%">
 </div>
