@@ -64,5 +64,5 @@ I care about more than getting a demo to work. I enjoy tracing failure modes, im
 ---
 
 <div align="center">
-<img src="./assets/closing-quote-centered.svg" alt="I build agentic LLM systems with RAG and tool calling — then evaluate, trace, and optimize them for production." width="100%">
+<img src="./assets/closing-quote-v2.svg" alt="LLMs, agents, RAG, evals, and a little chaos — that's the part of tech I can't get enough of." width="100%">
 </div>
